@@ -1,0 +1,33 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Market data - not included in public repository
+Data/
+data/
+
+# Model artifacts - excluded pending licensing confirmation
+models/
+*.pkl
+*.joblib
+
+# Generated outputs - excluded pending licensing confirmation
+Outputs/
+
+# Jupyter and editor files
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
